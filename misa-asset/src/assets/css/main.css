@@ -1,0 +1,41 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+@font-face {
+  font-family: "pt-iconosaurus-12";
+  src: url('../font/05a65153efe56028d343c10b53faa583.ttf') format('truetype');
+}
+#app {
+  height: 100%;
+}
+body {
+  font-family: "pt-iconosaurus-10", sans-serif;
+  margin: 0;
+  overflow: hidden;
+}
+.icon {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  mask-repeat: no-repeat;
+  mask-image: url("../icons/qlts-icon.svg");
+  background-color: #212121;
+}
+.icon-sidebar {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  mask-repeat: no-repeat;
+  mask-image: url("../icons/qlts-icon.svg");
+  background-color: #212121;
+}
+
+.display{
+  display: flex;
+}
+.align-items{
+  align-items: center;
+}
